@@ -14,11 +14,17 @@ Create Azure account
 https://azure.microsoft.com/en-us/free/?WT.mc_id=A261C142F
 
 # How to create my fist AKS
-## Cli 
+## Command-Line Interface (CLI) 
 ### Local Environment 
 #### Install Azure CLI on Windows
 In a windows environment, Azure CLI is installed via an MSI. Once it downloaded and installed you can use it with CMD or Powershell.
+
 ![ ](https://drive.google.com/file/d/1pE5kiDfLT-VmveBOHb0iPX7yzTQXndop/view?usp=sharing)
+
+once it is done, you can start with
+`az login`
+`az --version` 
+
 ### Azure Cloud shell
 
 #### Create Azure Cloud shell
