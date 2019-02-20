@@ -26,22 +26,13 @@ Click on  ![Cloud Shell icon](https://github.com/BuddhikaMayadunna/Aks/blob/mast
 
 ![cloud Shell](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Cloud%20Shell.JPG?raw=true)
 
-1. First of all we need to have create a Resource Group
+1. First of all we need to have create a Resource Group,
+
 `az group create --name AKSDemoFromPortal --location eastus`
 
 Output -
 
-`{`
-  `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/AKSDemoFromPortal",`
-  `"location": "southeastasia",`
-  `"managedBy": null,`
-  `"name": "AKSDemoFromPortal",`
-  `"properties": {`
-    `"provisioningState": "Succeeded"`
-  `},`
-  `"tags": null,`
-  `"type": null`
-`}`
+![az group create](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/az%20group%20create.JPG?raw=true)
 
 2. if you want to see all the resource groups 
 
@@ -49,45 +40,7 @@ Output -
 
 Output -
 
-`{`
-    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/AKSDemoFromPortal",`
-    `"location": "southeastasia",`
-    `"managedBy": null,`
-    `"name": "AKSDemoFromPortal",`
-    `"properties": {`
-    `},`
-    `"tags": null,`
-  `},`
-  `{`
-    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/DefaultResourceGroup-SEA",`
-    `"location": "southeastasia",`
-    `"managedBy": null,`
-    `"name": "DefaultResourceGroup-SEA",`
-    `"properties": {`
-      `"provisioningState": "Succeeded"`
-    `"tags": null,`
-    `"type": null`
-  `},`
-  `{`
-    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/MC_AKSDemoFromPortal_AKSDemoFromPortal_southeastasia",`
-    `"location": "southeastasia",`
-    `"name": "MC_AKSDemoFromPortal_AKSDemoFromPortal_southeastasia",`
-    `"properties": {`
-      `"provisioningState": "Succeeded"`
-    `},`
-    `"tags": null,`
-    `"type": null`
-  `{`
-    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/NetworkWatcherRG",`
-    `"location": "southeastasia",`
-    `"managedBy": null,`
-    `"name": "NetworkWatcherRG",`
-    `"properties": {`
-      `"provisioningState": "Succeeded"`
-    `},`
-    `"tags": null,`
-    `"type": null`
-  `}`
+![az group list](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/az%20group%20list.JPG?raw=true)
 
 3. To delete a resource group
 
@@ -95,9 +48,12 @@ Output -
 
 output -
 
+![az group delete](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/az%20group%20delete.JPG?raw=true)
 
 
-# 3. Create an Azure Kubernates Cluster from CLI (Windows).
+***
+
+# 4. Create an Azure Kubernates Cluster from CLI (Windows).
 In a windows environment, Azure CLI is installed via an MSI. Once it downloaded and installed you can use it with CMD or Powershell.
 
 once it is installed, you can start with following PowerShell command. You  have to use the **Powershell** but not the Powershell ISE
@@ -109,7 +65,7 @@ once it is installed, you can start with following PowerShell command. You  have
 
 ***
 
-# 4. Azure Resource Manager files(ARM).
+# 5. Azure Resource Manager files(ARM).
 
 ## Command-Line Interface (CLI) 
 ### Local Environment 
