@@ -6,7 +6,7 @@ https://azure.microsoft.com/en-us/free/?WT.mc_id=A261C142F
 1. Login to your Azure subscription
 2. Home -> Create Resource -> find "**Kubernates Service**" -> click "**Create**" button -> It will open up a create AKS blade in Azure portal.
 3. Select your Subscription. _Example_ - `" Visual Studio Enterprise – MPN"`
-4. Select a **Resource Group**. if there is no any just create a one. `"AKSDemoFromPortal"`
+4. Select a **Resource Group**. if there is no just create a one. `"AKSDemoFromPortal"`
 5. Provide a **Kubernates Cluster Name**. `"AKSDemoFromPortal"`
 6. Select **Kubernates Version**. `"1.12.5"`
 7. Provide **DNS Prefix**. `"AKSDemoFromPortal"`
@@ -15,7 +15,7 @@ https://azure.microsoft.com/en-us/free/?WT.mc_id=A261C142F
 
 ![Create](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Create%20Azure%20Kubernetes%20Cluster.JPG?raw=true)
 
-# 3. Create Azure Kubernates Cluster from CLI (Windows).
+# 3. Create an Azure Kubernates Cluster from CLI (Windows).
 In a windows environment, Azure CLI is installed via an MSI. Once it downloaded and installed you can use it with CMD or Powershell.
 once it is done, you can start with,
 
