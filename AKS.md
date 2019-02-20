@@ -1,19 +1,28 @@
-
-# Questions I had…
-### What is Kubernetes?
-* container-based applications
-### What is AKS?
-* It’s a service from Service Microsoft Azure
-* Managed Kubernetes Service
-### What is a Cluster?
-
-
-
-### Before starts,
-Create Azure account
+# 1. Create an Azure account
 https://azure.microsoft.com/en-us/free/?WT.mc_id=A261C142F
 
-# How to create my fist AKS
+# 2. Create an Azure Kubernates Cluster from the portal.
+
+1. Login to your Azure subscription
+2. Home -> Create Resource -> find "**Kubernates Service**" -> click "**Create**" button -> It will open up a create AKS blade in Azure portal.
+3. Select your Subscription. _Example_ - `" Visual Studio Enterprise – MPN"`
+4. Select a **Resource Group**. if there is no any just create a one. `"AKSDemoFromPortal"`
+5. Provide a **Kubernates Cluster Name**. `"AKSDemoFromPortal"`
+6. Select **Kubernates Version**. `"1.12.5"`
+7. Provide **DNS Prefix**. `"AKSDemoFromPortal"`
+8. Select **Node Size**  `Standard DS2 v2`
+9. Select **Node Count** `3`
+
+# 3. Create Azure Kubernates Cluster from CLI (Windows).
+In a windows environment, Azure CLI is installed via an MSI. Once it downloaded and installed you can use it with CMD or Powershell.
+once it is done, you can start with,
+
+`az login`
+
+`az --version` 
+
+# 4. Azure Resource Manager files(ARM).
+
 ## Command-Line Interface (CLI) 
 ### Local Environment 
 #### Install Azure CLI on Windows
