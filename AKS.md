@@ -13,6 +13,7 @@ https://azure.microsoft.com/en-us/free/?WT.mc_id=A261C142F
 8. Select **Node Size**  `Standard DS2 v2`
 9. Select **Node Count** `3`
 
+![Create](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Create%20Azure%20Kubernetes%20Cluster.JPG?raw=true)
 # 3. Create Azure Kubernates Cluster from CLI (Windows).
 In a windows environment, Azure CLI is installed via an MSI. Once it downloaded and installed you can use it with CMD or Powershell.
 once it is done, you can start with,
