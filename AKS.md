@@ -18,14 +18,89 @@ https://azure.microsoft.com/en-us/free/?WT.mc_id=A261C142F
 8. Select **Node Size**  `Standard DS2 v2`
 9. Select **Node Count** `3`
 
-then you can click **create & Review** button. You can go to the Azure portal and see under **Kubernates Service** your kubernetes service has been created.
+then you can click **create & Review** button. You can go to the Azure portal and see under **Kubernates Service** your Kubernetes service has been created.
 
 ***
+# 3. Create a Kubernetes Cluster from Azure Cloud Shell
+Click on  ![Cloud Shell icon](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Cloud%20Shell%20Icon.JPG?raw=true)  which is in your Azure portal and it will bring you up the cloud shell.
+
+![cloud Shell](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Cloud%20Shell.JPG?raw=true)
+
+1. First of all we need to have create a Resource Group
+`az group create --name AKSDemoFromPortal --location eastus`
+
+Output -
+
+`{`
+  `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/AKSDemoFromPortal",`
+  `"location": "southeastasia",`
+  `"managedBy": null,`
+  `"name": "AKSDemoFromPortal",`
+  `"properties": {`
+    `"provisioningState": "Succeeded"`
+  `},`
+  `"tags": null,`
+  `"type": null`
+`}`
+
+2. if you want to see all the resource groups 
+
+`az group list`
+
+Output -
+
+`{`
+    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/AKSDemoFromPortal",`
+    `"location": "southeastasia",`
+    `"managedBy": null,`
+    `"name": "AKSDemoFromPortal",`
+    `"properties": {`
+    `},`
+    `"tags": null,`
+  `},`
+  `{`
+    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/DefaultResourceGroup-SEA",`
+    `"location": "southeastasia",`
+    `"managedBy": null,`
+    `"name": "DefaultResourceGroup-SEA",`
+    `"properties": {`
+      `"provisioningState": "Succeeded"`
+    `"tags": null,`
+    `"type": null`
+  `},`
+  `{`
+    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/MC_AKSDemoFromPortal_AKSDemoFromPortal_southeastasia",`
+    `"location": "southeastasia",`
+    `"name": "MC_AKSDemoFromPortal_AKSDemoFromPortal_southeastasia",`
+    `"properties": {`
+      `"provisioningState": "Succeeded"`
+    `},`
+    `"tags": null,`
+    `"type": null`
+  `{`
+    `"id": "/subscriptions/30e2e629-f4fb-45f3-aef0-2bedb6f9cbf3/resourceGroups/NetworkWatcherRG",`
+    `"location": "southeastasia",`
+    `"managedBy": null,`
+    `"name": "NetworkWatcherRG",`
+    `"properties": {`
+      `"provisioningState": "Succeeded"`
+    `},`
+    `"tags": null,`
+    `"type": null`
+  `}`
+
+3. To delete a resource group
+
+`az group delete --name DefaultResourceGroup-SEA`
+
+output -
+
+
 
 # 3. Create an Azure Kubernates Cluster from CLI (Windows).
 In a windows environment, Azure CLI is installed via an MSI. Once it downloaded and installed you can use it with CMD or Powershell.
 
-once it is installerd, you can start with following powershell command. You  have to use the **Powershell** but not the Powershell ISE
+once it is installed, you can start with following PowerShell command. You  have to use the **Powershell** but not the Powershell ISE
 
 
 `az login`
