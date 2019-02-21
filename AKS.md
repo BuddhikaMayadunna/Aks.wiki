@@ -22,11 +22,11 @@ then you can click **create & Review** button. You can go to the Azure portal an
 
 ***
 # 3. Create a Kubernetes Cluster from Azure Cloud Shell
-Click on  ![Cloud Shell icon](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Cloud%20Shell%20Icon.JPG?raw=true)  which is in your Azure portal and it will bring you up the cloud shell.
+Click on![Cloud Shell icon](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Cloud%20Shell%20Icon.JPG?raw=true)  which is in your Azure portal and it will bring you up the cloud shell.
 
 ![cloud Shell](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/Cloud%20Shell.JPG?raw=true)
 
-1. First of all we need to have create a Resource Group,
+1. First of all, we need to create a Resource Group,
 
 `az group create --name AKSDemoFromPortal --location eastus`
 
