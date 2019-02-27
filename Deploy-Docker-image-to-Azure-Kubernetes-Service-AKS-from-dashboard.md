@@ -23,4 +23,6 @@ Now, Click **Deploy ** and wait few minutes until its getting created. This will
 * 3 pods
 * Service
 
-you may need to wait until **service external endpoint** appears. once you click on that, Congratulations!, you will have an application which is running on Azure kubernetes service (aks)
+you may need to wait until **service external endpoint** appears. once you click on that, Congratulations!, you will have an application which is running on Azure kubernetes service (aks).
+
+![sample app created](https://github.com/BuddhikaMayadunna/Aks/blob/master/Images/sample%20angular%20app%20created.JPG?raw=true)
